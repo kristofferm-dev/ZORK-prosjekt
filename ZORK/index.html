@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZORK</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Eventyr</h1>
+    <p id="eventyrtekst">Du starter i landsbyen din rett etter angrepet er ferdig.
+        Lederen til Nordiska beordrer armeen hans til å flykte tilbake til landsbyen dems.
+        Alt er ødelagt. Det ligger lik overalt.
+        Men du gidder ikke å syntes synd på deg selv. Det endrer ingenting uansett.
+        Du må finne denne lederen og passe på at han får som fortjent for alt han har ødelagt for deg.</p>
+        <p id="konsekvensTekst"></p>
+        <p id="avslutningsTekst"></p>
+    <p id="ekstraTekst">Hva gjør du?</p>
+    <img id="eventyrBilde" src="images/village.jpg" alt="">
+    <br><br><br>
+    <div class="buttons">
+    <button onclick="choosePathLeft()">Søk rundt i skrotet</button>
+    <button onclick=""></button>
+    <button onclick="choosePathRight()">Følg sporene til Nordiska umiddelbart</button>
+    <br><br>
+    <button onclick="visInventory()" id="ryggsekk">Vis ryggsekk</button>
+    </div>
+    <p id="inventory"></p>
+    <p id="statusText"></p>
+    <script src="script.js"></script>
+</body>
+
+</html>

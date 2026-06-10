@@ -1,0 +1,106 @@
+Du starter i landsbyen din rett etter angrepet er ferdig.
+Lederen til Nordiska beordrer armeen hans til å flykte tilbake til landsbyen dems.
+Alt er ødelagt. Det ligger lik overalt.
+Men du gidder ikke å syntes synd på deg selv. Det endrer ingenting uansett.
+Du må finne denne lederen og passe på at han får som fortjent for alt han har ødelagt for deg.
+
+
+
+
+
+mål: finne lederen av de som angrep landsbyen din og drepe han som hevn for alle han drepte.
+
+SCENE 1 – Landsbyen (start)
+Tre valg → setter tre ulike “personlighetstilstander”:
+- Left: Finner kniv → hasKnife = true
+- Middle: Finner overlevende → survivorFound = true, senere gir dette intel = true
+- Right: Blodtørst → bloodthirst = true, status “Bloodthirsty”
+→ Alle leder til Scene 2.
+
+SCENE 2 – Skogen (del 1)
+Tekst varierer basert på state. → Går videre til Scene 3.
+
+SCENE 3 – Utkikkspost
+Tre valg:
+- A: Undersøk posten → Får skjold → shield = true
+- B: Følg sporene → leder til Scene 4
+- C: Rop ut → kan trigge fiender eller en overlevende → leder til Scene 4, men med annen stemning
+
+SCENE 4 – Sporene deler seg
+Du finner to typer spor:
+- Tunge støvler → leder mot en leir (Scene 5A)
+- Lettere fotspor → leder mot en speider (Scene 5B)
+Valg:
+- Følg støvlene → Scene 5A
+- Følg lette spor → Scene 5B
+
+SCENE 5A – Fiendens leir (kampfokusert gren)
+Her kan du:
+- Snike deg inn (krever intel eller hasKnife)
+- Gå rett inn (hvis bloodthirst = true, dette blir farligere)
+- Observere fra avstand (gir info → intel = true)
+→ Alle leder til Scene 6, men med ulike konsekvenser.
+
+SCENE 5B – Speideren (dialoggren)
+Du møter en speider fra fienden:
+- Overbevise han om å gi info (lettere hvis du fant overlevende)
+- True han (lettere hvis bloodthirst = true)
+- Drepe han (gir deg info, men øker blodtørst → bloodthirst = true)
+→ Leder til Scene 6.
+
+SCENE 6 – Porten til festningen
+Du står foran inngangen.
+Valg:
+- Snike inn (krever intel)
+- Angripe frontalt (blodtørst gir bonus, men risiko)
+- Late som du er en av dem (krever speider-info fra Scene 5B)
+→ Leder til Scene 7.
+
+SCENE 7 – Konfrontasjon med vaktene
+Mini‑kamp eller dialog.
+- Hvis du har skjold → du tar mindre skade
+- Hvis du har kniv → du kan ta ut en vakt stille
+- Hvis du har overlevende → de kan distrahere vaktene
+- Hvis du er blodtørstig → du kan miste kontrollen
+→ Leder til Scene 8.
+
+SCENE 8 – Møtet med lederen
+Dette er den store moralske testen.
+Valg:
+- Drepe han umiddelbart (blodtørst → “bad ending”)
+- Lytte til hva han sier (kan gi “good ending”)
+- Spare han (kun mulig hvis du ikke er blodtørstig)
+→ Leder til Scene 9.
+
+SCENE 9 – Ending
+Tre mulige slutter basert på state + valg:
+
+Ending 1 – Good
+Du får hevn uten å miste deg selv
+→ Krever:
+- Ikke blodtørstig
+- Du velger å spare eller drepe han kontrollert
+
+Ending 2 – Bad
+Du får hevn, men blir som dem
+→ Trigges hvis:
+- bloodthirst = true
+- Du dreper han brutalt
+
+Ending 3 – Tragic
+Du dør uten å få hevn
+→ Trigges hvis:
+- Du angriper frontalt uten skjold/kniv
+- Du mislykkes i sniking
+
+Endings:
+Du får tatt hevn uten å miste deg selv i prosessen.
+Du får ikke tatt hevn og dør i kampen.
+Du får tatt hevn men du blir like ille som de som ødela landsbyen din.
+
+        document.querySelectorAll('button')[0].textContent = "";
+        document.querySelectorAll('button')[1].textContent = "";
+        document.querySelectorAll('button')[2].textContent = "";
+        document.querySelectorAll('button')[0].setAttribute('onclick', "");
+        document.querySelectorAll('button')[1].setAttribute('onclick', "");
+        document.querySelectorAll('button')[2].setAttribute('onclick', "");
